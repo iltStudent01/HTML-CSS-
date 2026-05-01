@@ -1,5 +1,8 @@
 # Design Rationale
 
+## Website
+[View the live site here](https://iltstudent01.github.io/HTML-CSS-/)
+
 ## HTML Structure
 I used semantic HTML5 elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>` to ensure the content is logically organized and accessible. Each page has a clear structure, with navigation links for easy movement between pages. The heading hierarchy is consistent and meaningful, supporting both accessibility and SEO.
 

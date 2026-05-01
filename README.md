@@ -2,6 +2,9 @@
 
 This is a static, multi-page portfolio website built as an assessment of HTML, CSS, and responsive design skills.
 
+## Website
+[View the live site here](https://iltstudent01.github.io/HTML-CSS-/)
+
 ## Pages
 - Home
 - About
